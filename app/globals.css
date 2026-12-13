@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Dancing+Script:wght@400..700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* 
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+*/
+:root {
+  --bg: #ffffff;
+  --text: #333;
+}
+
+.dark {
+  --bg: #111827;
+  --text: #f3f4f6;
+}
+
+html,
+body {
+  transition: background-color 0.3s, color 0.3s;
+}
+/* html.dark {
+  color-scheme: dark;
+} */
+body {
+  /* background-color: #202936;
+  color: #fff; */
+  font-family: Archivo,sans-serif;
+}
+
+.container {
+  margin: auto!important;
+}
+p{color: #658fa5}
+table{border:1px solid #ebf1f6;border-radius:20px}
+table tr, table th{border-bottom:1px solid #333f55}
+table th{color:#7c8fac!important}
+
+input {
+  background-color: transparent;
+  color:#fff
+}
+/* Sidebar dropdown menu*/
+/* Menu styling */
+.menu {
+  list-style: none;
+  background-color: transparent;
+  display: flex;
+}
+
+.menu li {
+  position: relative;
+}
+
+.menu a {
+  display: block;
+  padding: 15px 20px;
+  text-decoration: none;
+}
+
+
+/* Dropdown */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white!important;
+  color: #111827!important;
+  list-style: none;
+  min-width: 160px;
+}
+.dark .dropdown-menu {
+  background-color:#111827!important;
+  color:white!important;
+}
+.dropdown-menu li a {
+  padding: 12px 15px;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+/* home */
+
+.expense .recharts-wrapper,
+.sales .recharts-wrapper{width: 400px!important;height:130px!important;    }
+.expense .recharts-wrapper svg
+{
+position: absolute;
+    transform: translateX(-50%);
+    left: 60%;
+    top: -51px;
+}
+.sales .recharts-wrapper svg{
+position: absolute;
+ transform: translateX(-50%);
+    left: 55%;
+    top: -51px;
+}
+.expense .recharts-wrapper svg,
+.sales .recharts-wrapper svg{width: 400px!important;height:230px!important;}
+
+@media (max-width: 760px){
+  .expense .recharts-wrapper svg,
+  .sales .recharts-wrapper svg{
+      margin: auto;
+      text-align: center;
+      position: absolute;
+      left: 50%;
+      transform: translateX(60px);  
+  }
+}
+.shopList-svg{    transform: translate(-50%, -61%);}
+.hassle-img{margin:auto!important}
+.hassle h2{text-align: center;
+    font-size: 30px;
+    font-weight: 600;}
+/* 
+.about-intro{
+background-color:[rgba (93, 135, 255, 0.1)]} */
+
